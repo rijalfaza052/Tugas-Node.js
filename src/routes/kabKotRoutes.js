@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const kabkotController = require('../controllers/kabkotController');
+router.get('/', kabkotController.getAllKabkot);
+router.get('/provinsi/:provinsi_id', kabkotController.getKabkotByProvinsi);
+router.get('/:id', kabkotController.getKabkotById);
+router.post('/', kabkotController.createKabkot);
+router.put('/:id', kabkotController.updateKabkot);
+router.delete('/:id', kabkotController.deleteKabkot);
+module.exports = router;
